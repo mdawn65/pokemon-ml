@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated datasets
+data/
+
+# Model outputs
+models/*.pth
+logs/
+
+# Generated metadata/cache
+name_map_cache.json
+class_names.json
+
+# OS files
+.DS_Store
